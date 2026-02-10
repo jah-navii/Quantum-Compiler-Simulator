@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "num_qubits": 1,
+  "ops": [
+    { "op": "measure", "qubit": 0 }
+  ]
+}
+

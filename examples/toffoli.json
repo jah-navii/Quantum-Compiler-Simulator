@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "num_qubits": 3,
+  "ops": [
+    { "op": "ccx", "controls": [0, 1], "targets": [2] },
+    { "op": "measure", "qubit": 2, "cbit": 0 }
+  ]
+}
+

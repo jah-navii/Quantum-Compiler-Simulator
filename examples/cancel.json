@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "num_qubits": 1,
+  "ops": [
+    { "op": "h", "targets": [0] },
+    { "op": "h", "targets": [0] },
+    { "op": "t", "targets": [0] },
+    { "op": "tdg", "targets": [0] },
+    { "op": "measure", "qubit": 0, "cbit": 0 }
+  ]
+}
+

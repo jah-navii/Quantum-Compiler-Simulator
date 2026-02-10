@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "num_qubits": 1,
+  "ops": [
+    { "op": "rx", "targets": [0], "params": [1.57079632679] },
+    { "op": "rx", "targets": [0], "params": [1.57079632679] },
+    { "op": "rz", "targets": [0], "params": [3.14159265359] },
+    { "op": "measure", "qubit": 0, "cbit": 0 }
+  ]
+}
+

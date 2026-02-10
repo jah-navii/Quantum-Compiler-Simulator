@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "num_qubits": 2,
+  "ops": [
+    { "op": "cx", "targets": [1] }
+  ]
+}
+
