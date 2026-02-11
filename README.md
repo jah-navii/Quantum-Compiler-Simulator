@@ -120,11 +120,12 @@ ___________________________
    cargo run -- --in bell.json --out ir --no-opt
 ```
 ## Error Handling Example 
+```
 ** Invalid qubit index:
    Error E005: Qubit index out of range
    at ops[0].targets[0]
    help: Valid qubit range is 0..1
-
+```
 ## Project Structure
 ```
 src/
