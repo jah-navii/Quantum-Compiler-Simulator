@@ -54,6 +54,7 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
    
 ## Input Format (JSON)
 
+```json
 {
   "version": 1,
   "num_qubits": 2,
@@ -64,6 +65,7 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
     { "op": "measure", "qubit": 1, "cbit": 1 }
   ]
 }
+```
 
 ## Supported Gates
 ___________________________
