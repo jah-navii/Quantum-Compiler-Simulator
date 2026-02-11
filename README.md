@@ -3,7 +3,7 @@
 QRF Simulator is a modular Quantum Circuit Frontend Compiler written in Rust.
 
 This module provides:
-
+```
 -JSON-based circuit input
 
 -Abstract Syntax Tree (AST)
@@ -16,14 +16,14 @@ This module provides:
 
 -Multi-format output:
 
---IR dump
+  --IR dump
 
---ASCII circuit visualization
+  --ASCII circuit visualization
 
---OpenQASM 2.0
+  --OpenQASM 2.0
 
---OpenQASM 3.0
-
+  --OpenQASM 3.0
+```
 This project is the frontend component of the larger QR Simulator system.
 
 ## Features
