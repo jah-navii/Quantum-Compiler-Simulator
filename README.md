@@ -129,7 +129,19 @@ src/
     ir_dump.rs
     qasm2.rs
     qasm3.rs
-
+examples/
+    bell.json
+    cancel.json
+    error_arity.json
+    error_measure.json
+    error_ooob.json
+    ghz.json
+    parallel.json
+    rotations.json
+    toffoli.json
+tests/
+    frontend.rs
+    
 $ Future Extensions $
 
 ** Simulator Backend integration
