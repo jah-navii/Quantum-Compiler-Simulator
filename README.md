@@ -103,10 +103,10 @@ ___________________________
 ```bash
    cargo run -- --in bell.json --out ascii
 ```
-   ** Example: **
+  ``` ** Example: **
       q0: H ■ M ──
       q1: ──X ──M
-      
+ ```     
 ** OpenQASM 2.0:
 ```bash
    cargo run -- --in bell.json --out qasm2
