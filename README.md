@@ -36,15 +36,17 @@ This project is the frontend component of the larger QR Simulator system.
 ** Lightweight optimization passes
 ** CLI interface
 
-$ Compiler Architecture $
+## Compiler Architecture
 
 JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-ready) -> Outputs (IR / ASCII / QASM2 / QASM3)
 
-$ Installation $
+## Installation 
 
 ** Clone:
+'''bash
    git clone <repo-url>
    cd QRFsim
+'''
 
 ** Build:
    cargo build
