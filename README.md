@@ -93,6 +93,13 @@ ___________________________
 ```bash
    cat bell.json | cargo run -- --out ascii
 ```
+
+To run using examples:
+```bash
+cargo run -- --in examples/toffoli.json --out qasm2
+cargo run -- --in examples/ghz.json --out qasm3
+cargo run -- --in examples/bell.json --out qasm3
+```
 ## Output Modes
 
 ** IR (Internal Representation):
