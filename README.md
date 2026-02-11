@@ -38,7 +38,7 @@ This project is the frontend component of the larger QR Simulator system.
 ```
 ## Compiler Architecture
 
-JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-ready) -> Outputs (IR / ASCII / QASM2 / QASM3)
+```JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-ready) -> Outputs (IR / ASCII / QASM2 / QASM3)```
 
 ## Installation 
 
@@ -71,6 +71,7 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
 ```
 
 ## Supported Gates
+```
 ___________________________
 | Gate    | Description   |
 |h        | Hardmard      |
@@ -80,6 +81,7 @@ ___________________________
 |CX       | CNOT          |
 |CCX      | Toffoli       |
 |rx,ry,rz | Rotation      |
+```
 
 ## Running QRF Simulator
 
@@ -124,7 +126,7 @@ ___________________________
    help: Valid qubit range is 0..1
 
 ## Project Structure
-
+```
 src/
   main.rs
   lib.rs
@@ -154,15 +156,16 @@ examples/
     toffoli.json
 tests/
     frontend.rs
-    
+```    
 ## Future Extensions 
-
+```
 ** Simulator Backend integration
 ** OpenQASM 3.0 dynamic control
 ** Advanced optimization passes
 ** Circuit benchmarking
 ** Performance profiling
-
+```
 ## Collaborators
+```
 ** Rohit Bantupalli
-
+```
