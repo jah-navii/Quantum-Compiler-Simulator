@@ -49,7 +49,7 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
 ```
 ** Build:
    ```bash
-   cargo build
+      cargo build
    ```
 ** Run Help:
 ```bash
@@ -84,31 +84,39 @@ ___________________________
 ## Running QRF Simulator
 
 ** Run with file:
+```bash
    cargo run -- --in bell.json --out ir
-   
+   ```
 ** Run using stdin:
+```bash
    cat bell.json | cargo run -- --out ascii
-
+```
 ## Output Modes
 
 ** IR (Internal Representation):
+```bash
    cargo run -- --in bell.json --out ir
-
+```
 ** ASCII Virtualization:
+```bash
    cargo run -- --in bell.json --out ascii
+```
    ** Example: **
       q0: H ■ M ──
       q1: ──X ──M
       
 ** OpenQASM 2.0:
+```bash
    cargo run -- --in bell.json --out qasm2
-
+```
 ** OpenQASM 3.0:
+```bash
    cargo run -- --in bell.json --out qasm3
-
+```
 ** To Disable Optimization:
+```bash
    cargo run -- --in bell.json --out ir --no-opt
-
+```
 ## Error Handling Example 
 ** Invalid qubit index:
    Error E005: Qubit index out of range
