@@ -43,10 +43,8 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
 ## Installation 
 
 ** Clone:
-'''bash
    git clone <repo-url>
    cd QRFsim
-'''
 
 ** Build:
    cargo build
@@ -54,7 +52,7 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
 ** Run Help:
    cargo rub -- --help
    
-$ Input Format (JSON) $
+## Input Format (JSON)
 
 {
   "version": 1,
@@ -67,7 +65,7 @@ $ Input Format (JSON) $
   ]
 }
 
-$ Supported Gates $
+## Supported Gates
 ___________________________
 | Gate    | Description   |
 |h        | Hardmard      |
@@ -78,7 +76,7 @@ ___________________________
 |CCX      | Toffoli       |
 |rx,ry,rz | Rotation      |
 
-$ Running QRF Simulator $
+## Running QRF Simulator
 
 ** Run with file:
    cargo run -- --in bell.json --out ir
@@ -86,7 +84,7 @@ $ Running QRF Simulator $
 ** Run using stdin:
    cat bell.json | cargo run -- --out ascii
 
-$ Output Modes $
+## Output Modes
 
 ** IR (Internal Representation):
    cargo run -- --in bell.json --out ir
@@ -106,13 +104,13 @@ $ Output Modes $
 ** To Disable Optimization:
    cargo run -- --in bell.json --out ir --no-opt
 
-$ Error Handling Example $
+## Error Handling Example 
 ** Invalid qubit index:
    Error E005: Qubit index out of range
    at ops[0].targets[0]
    help: Valid qubit range is 0..1
 
-$ Project Structure $
+## Project Structure
 
 src/
   main.rs
@@ -144,7 +142,7 @@ examples/
 tests/
     frontend.rs
     
-$ Future Extensions $
+## Future Extensions 
 
 ** Simulator Backend integration
 ** OpenQASM 3.0 dynamic control
@@ -152,6 +150,6 @@ $ Future Extensions $
 ** Circuit benchmarking
 ** Performance profiling
 
-$ Collaborators $
-** Rohit Bantupalli **
+## Collaborators
+** Rohit Bantupalli
 
