@@ -1,5 +1,5 @@
-use qc_frontend::backends::{AsciiBackend, Backend, IrBackend, QasmBackend, Qasm3Backend};
-use qc_frontend::compile_json_to_ir;
+use qrf_sim::backends::{AsciiBackend, Backend, IrBackend, QasmBackend, Qasm3Backend};
+use qrf_sim::compile_json_to_ir;
 use std::fs;
 use std::io::{self, Read};
 
@@ -42,10 +42,10 @@ fn main() {
             "--no-opt" => optimize = false,
             "--help" | "-h" => {
                 eprintln!(
-                    "qc_frontend\n\
+                    "qrf_sim\n\
                      USAGE:\n\
-                     qc_frontend --in file.json --out ir|ascii|qasm2|qasm3 [--no-opt]\n\
-                     cat file.json | qc_frontend --out ascii\n"
+                     QRFsim --in file.json --out ir|ascii|qasm2|qasm3 [--no-opt]\n\
+                     cat file.json | qrf_sim --out ascii\n"
                 );
                 return;
             }
@@ -75,7 +75,7 @@ fn main() {
     };
 
     if optimize {
-        ir = qc_frontend::opt::optimize_ir(ir);
+        ir = qrf_sim::opt::optimize_ir(ir);
     }
 
     let backend: Box<dyn Backend> = match out {
