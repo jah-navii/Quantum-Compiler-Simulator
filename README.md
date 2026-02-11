@@ -43,15 +43,18 @@ JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-
 ## Installation 
 
 ** Clone:
+```bash
    git clone <repo-url>
    cd QRFsim
-
+```
 ** Build:
+   ```bash
    cargo build
-   
+   ```
 ** Run Help:
+```bash
    cargo rub -- --help
-   
+   ```
 ## Input Format (JSON)
 
 ```json
