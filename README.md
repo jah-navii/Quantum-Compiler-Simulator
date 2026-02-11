@@ -1,4 +1,4 @@
-** Quantum Circuit Frontend Compiler (Rust) **
+### Quantum Circuit Frontend Compiler (Rust)
 
 QRF Simulator is a modular Quantum Circuit Frontend Compiler written in Rust.
 
@@ -26,7 +26,7 @@ This module provides:
 
 This project is the frontend component of the larger QR Simulator system.
 
-$ Features $
+## Features
 
 ** Structured compiler pipeline
 ** Strict semantic validation
