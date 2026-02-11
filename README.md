@@ -27,7 +27,7 @@ This module provides:
 This project is the frontend component of the larger QR Simulator system.
 
 ## Features
-
+```
 ** Structured compiler pipeline
 ** Strict semantic validation
 ** Human-readable error diagnostics
@@ -35,7 +35,7 @@ This project is the frontend component of the larger QR Simulator system.
 ** ASCII circuit visualization
 ** Lightweight optimization passes
 ** CLI interface
-
+```
 ## Compiler Architecture
 
 JSON Input -> DTO (serde) -> AST (normalized) -> HIR (validated) -> IR (backend-ready) -> Outputs (IR / ASCII / QASM2 / QASM3)
