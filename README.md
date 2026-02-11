@@ -168,5 +168,5 @@ tests/
 ```
 ## Collaborators
 ```
-** Rohit Bantupalli
+
 ```
