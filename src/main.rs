@@ -13,8 +13,8 @@ enum OutFmt {
 
 fn main() {
     // Usage:
-    //   qc_frontend --in file.json --out ir|ascii|qasm2|qasm3 [--no-opt]
-    //   cat file.json | qc_frontend --out ascii
+    //   qrf_sim --in file.json --out ir|ascii|qasm2|qasm3 [--no-opt]
+    //   cat file.json | qrf_sim --out ascii
 
     let mut input_path: Option<String> = None;
     let mut out = OutFmt::Ir;
