@@ -176,7 +176,5 @@ tests/
 ## Collaborators
 ```
 Rohit Bantupalli
-```
-```
 Bheemappa Halavar
 ```
