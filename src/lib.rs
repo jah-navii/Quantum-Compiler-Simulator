@@ -7,6 +7,7 @@ pub mod hir;
 pub mod ir;
 pub mod lower;
 pub mod opt;
+pub mod sim;
 pub mod validate;
 
 use diag::Diagnostic;

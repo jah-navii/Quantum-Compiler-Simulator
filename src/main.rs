@@ -9,6 +9,7 @@ enum OutFmt {
     Ascii,
     Qasm2,
     Qasm3,
+    Counts,
 }
 
 fn main() {
@@ -33,8 +34,9 @@ fn main() {
                     "ascii" => OutFmt::Ascii,
                     "qasm2" => OutFmt::Qasm2,
                     "qasm3" => OutFmt::Qasm3,
+                    "counts" => OutFmt::Counts,
                     _ => {
-                        eprintln!("Invalid --out. Use ir|ascii|qasm2|qasm3");
+                        eprintln!("Invalid --out. Use ir|ascii|qasm2|qasm3|counts");
                         std::process::exit(2);
                     }
                 }
@@ -44,8 +46,9 @@ fn main() {
                 eprintln!(
                     "qrf_sim\n\
                      USAGE:\n\
-                     QRFsim --in file.json --out ir|ascii|qasm2|qasm3 [--no-opt]\n\
-                     cat file.json | qrf_sim --out ascii\n"
+                     QRFsim --in file.json --out ir|ascii|qasm2|qasm3|counts [--no-opt]\n\
+                     cat file.json | qrf_sim --out ascii\n\
+                     counts: run 1024 shots and print a measurement histogram\n"
                 );
                 return;
             }
@@ -78,11 +81,22 @@ fn main() {
         ir = qrf_sim::opt::optimize_ir(ir);
     }
 
+    if let OutFmt::Counts = out {
+        let counts = qrf_sim::sim::simulate_with_shots(&ir, 1024);
+        let mut entries: Vec<_> = counts.into_iter().collect();
+        entries.sort_by(|(a, _), (b, _)| a.cmp(b));
+        for (bitstring, count) in entries {
+            println!("{bitstring}: {count}");
+        }
+        return;
+    }
+
     let backend: Box<dyn Backend> = match out {
         OutFmt::Ir => Box::new(IrBackend),
         OutFmt::Ascii => Box::new(AsciiBackend),
         OutFmt::Qasm2 => Box::new(QasmBackend),
         OutFmt::Qasm3 => Box::new(Qasm3Backend),
+        OutFmt::Counts => unreachable!(),
     };
 
     match backend.emit(&ir) {
